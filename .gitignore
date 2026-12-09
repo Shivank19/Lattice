@@ -158,6 +158,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+lattice_env/
 
 # Conda environments
 conda-meta/
@@ -221,3 +222,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets and generated data
+data/raw/
+data/processed/
+data/graphs/
